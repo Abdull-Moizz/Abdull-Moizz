@@ -121,6 +121,7 @@
 | Project | Description | Stack |
 |---|---|---|
 | 🌊 [**UrbanFloodBench**](https://github.com/Abdull-Moizz/UrbanFloodBench) | Spatio-temporal graph neural network that predicts urban flood water levels across 1D drainage and 2D surface nodes | `PyTorch` `GNN` `Jupyter` |
+| 💻 [**CodeCollab**](https://github.com/sdnr1418/CodeCollab) <br><sub>👥 Team Project</sub> | Real-time collaborative code editor where teams share rooms, edit code together live, chat and run code in the browser | `MongoDB` `Express` `React` `Node.js` `Socket.IO` `Yjs` `Monaco Editor` `Redux Toolkit` `Tailwind CSS` `Judge0` `JWT` `PWA` |
 | 🚗 **Lane Change Detection System** | Computer vision system that detects road lanes and lane changes from driving video | `Python` `OpenCV` `Computer Vision` |
 | 📄 [**pdf-rag**](https://github.com/Abdull-Moizz/pdf-rag) | Q&A over PDFs with retrieval-augmented generation, hybrid retrieval and a Streamlit UI | `Python` `RAG` `Streamlit` `Claude API` |
 | 🧮 [**CalcMaster**](https://github.com/Abdull-Moizz/CalcMaster) | Desktop scientific calculator with offline graph plotting, differentiation, equation solving and unit conversion | `C#` `.NET` |
