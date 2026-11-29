@@ -3,9 +3,12 @@
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=650&lines=Data+Scientist+%7C+ML+Engineer;BS+Data+Science+%40+FAST-NUCES+Lahore;Building+SPIRA+%E2%80%94+Skin+Disease+Detection" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=800&lines=Gold+Medalist;Data+Scientist+%7C+Full+Stack+Developer+%7C+AI%2FML+Engineer" alt="Typing SVG" /></a>
 
-<img src="https://komarev.com/ghpvc/?username=Abdull-Moizz&label=Profile%20views&color=0ea5e9&style=flat-square" />
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
+<a href="https://github.com/Abdull-Moizz"><img src="https://img.shields.io/badge/GitHub-0d1117?style=flat&logo=github&logoColor=white" /></a>
+<a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-0EA5E9?style=flat&logo=gmail&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=Abdull-Moizz&label=Profile%20Views&color=0ea5e9&style=flat" />
 
 </div>
 
@@ -20,7 +23,7 @@
 ║                          Abdul Moiz                          ║
 ╠══════════════════════════════════════════════════════════════╣
 ║                                                              ║
-║   Role       : Data Scientist & Python Developer             ║
+║   Role       : Data Scientist & Full Stack Developer         ║
 ║   Education  : BS Data Science @ FAST-NUCES (2023-2027)      ║
 ║   Honors     : Gold Medalist | 2x Dean's List                ║
 ║   Experience : Python Developer Intern @ Aspire Analytica    ║
@@ -82,10 +85,13 @@
 ![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
 
-**Web & Apps**
+**Web & Full Stack (MERN)**
 
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 
 **Tools & Platforms**
