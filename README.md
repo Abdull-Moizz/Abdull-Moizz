@@ -121,6 +121,7 @@
 | Project | Description | Stack |
 |---|---|---|
 | 🌊 [**UrbanFloodBench**](https://github.com/Abdull-Moizz/UrbanFloodBench) | Spatio-temporal graph neural network that predicts urban flood water levels across 1D drainage and 2D surface nodes | `PyTorch` `GNN` `Jupyter` |
+| 🚗 **Lane Change Detection System** | Computer vision system that detects road lanes and lane changes from driving video | `Python` `OpenCV` `Computer Vision` |
 | 📄 [**pdf-rag**](https://github.com/Abdull-Moizz/pdf-rag) | Q&A over PDFs with retrieval-augmented generation, hybrid retrieval and a Streamlit UI | `Python` `RAG` `Streamlit` `Claude API` |
 | 🧮 [**CalcMaster**](https://github.com/Abdull-Moizz/CalcMaster) | Desktop scientific calculator with offline graph plotting, differentiation, equation solving and unit conversion | `C#` `.NET` |
 | 🧠 [**Mental-Health-And-Technology-Usage**](https://github.com/Abdull-Moizz/Mental-Health-And-Tehnology-Usage) | ML model that predicts mental health status from lifestyle and environmental factors | `Python` `scikit-learn` |
