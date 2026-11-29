@@ -3,9 +3,9 @@
 
 <div align="center">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=650&lines=Data+Scientist+%7C+ML+Engineer;BS+Data+Science+%40+FAST-NUCES+Lahore;Teaching+Assistant+%E2%80%94+Computer+Networks;Building+SPIRA+%E2%80%94+Skin+Disease+Detection" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=650&lines=Data+Scientist+%7C+ML+Engineer;BS+Data+Science+%40+FAST-NUCES+Lahore;Building+SPIRA+%E2%80%94+Skin+Disease+Detection" alt="Typing SVG" /></a>
 
-<img src="https://komarev.com/ghpvc/?username=Abdulmoiz781&label=Profile%20views&color=0ea5e9&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=Abdull-Moizz&label=Profile%20views&color=0ea5e9&style=flat-square" />
 
 </div>
 
@@ -16,15 +16,21 @@
 > I build machine learning and data products, from graph neural networks for flood prediction to RAG systems that answer questions over PDFs.
 
 ```text
-┌──────────────────────────────────────────────────────────────┐
-│  👤  Name        :  Abdul Moiz                               │
-│  🎓  Education   :  BS Data Science, FAST-NUCES Lahore (2023–)│
-│  🧑‍🏫  Role        :  TA — Computer Networks (CS3001)          │
-│  🔬  FYP         :  SPIRA — skin disease detection from images│
-│  📚  Learning    :  Generative AI, Diffusion Models, GNNs     │
-│  📍  Location    :  Lahore, Pakistan                          │
-│  🎯  Goal        :  Ship ML that solves real-world problems   │
-└──────────────────────────────────────────────────────────────┘
+╔══════════════════════════════════════════════════════════════╗
+║                          Abdul Moiz                          ║
+╠══════════════════════════════════════════════════════════════╣
+║                                                              ║
+║   Role       : Data Scientist & Python Developer             ║
+║   Education  : BS Data Science @ FAST-NUCES (2023-2027)      ║
+║   Honors     : Gold Medalist | 2x Dean's List                ║
+║   Experience : Python Developer Intern @ Aspire Analytica    ║
+║   FYP        : SPIRA - Skin Disease Detection from Images    ║
+║   Location   : Lahore, Pakistan                              ║
+║   Learning   : Generative AI · Diffusion Models · GNNs · RAG ║
+║   Goal       : Build ML systems that solve real-world        ║
+║                problems at scale                             ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
 ```
 
 ---
@@ -33,15 +39,25 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Abdulmoiz781&theme=tokyonight&hide_border=true&background=0d1117" height="170"/>
+<img src="https://streak-stats.demolab.com?user=Abdull-Moizz&theme=tokyonight&hide_border=true&background=0d1117" height="170"/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abdulmoiz781&theme=tokyonight" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Abdull-Moizz&theme=tokyonight" width="100%"/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Abdulmoiz781&theme=tokyonight" height="165"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Abdulmoiz781&theme=tokyonight" height="165"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Abdulmoiz781&theme=tokyonight" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Abdull-Moizz&theme=tokyonight" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Abdull-Moizz&theme=tokyonight" height="165"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Abdull-Moizz&theme=tokyonight" height="165"/>
 
 </div>
+
+---
+
+## 🏆 Achievements & Experience
+
+| | Achievement | Details |
+|:---:|---|---|
+| 🥇 | **Gold Medal** | FAST-NUCES Lahore |
+| 🎖️ | **Dean's List (2x)** | FAST-NUCES Lahore |
+| 💼 | **Python Developer Intern** | Aspire Analytica |
 
 ---
 
@@ -85,19 +101,13 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| 🌊 [**UrbanFloodBench**](https://github.com/Abdulmoiz781/UrbanFloodBench) | Spatio-temporal graph neural network that predicts urban flood water levels across 1D drainage and 2D surface nodes | `PyTorch` `GNN` `Jupyter` |
-| 📄 [**pdf-rag**](https://github.com/Abdulmoiz781/pdf-rag) | Q&A over PDFs with retrieval-augmented generation, hybrid retrieval and a Streamlit UI | `Python` `RAG` `Streamlit` `Claude API` |
-| 🧮 [**CalcMaster**](https://github.com/Abdulmoiz781/CalcMaster) | Desktop scientific calculator with offline graph plotting, differentiation, equation solving and unit conversion | `C#` `.NET` |
-| 🧠 [**Mental-Health-And-Technology-Usage**](https://github.com/Abdulmoiz781/Mental-Health-And-Tehnology-Usage) | ML model that predicts mental health status from lifestyle and environmental factors | `Python` `scikit-learn` |
-| 🎓 [**SmartAcademicPortal**](https://github.com/Abdulmoiz781/SmartAcademicPortal) | Academic management portal | `JavaScript` |
-| 📅 [**Event-Management-System**](https://github.com/Abdulmoiz781/Event-Management-System) | Event planning and management system | `JavaScript` |
-| 🎮 [**Mini_Games**](https://github.com/Abdulmoiz781/Mini_Games) | Classic mini-games written in several languages, including Assembly | `Assembly` `C++` |
-
----
-
-## 📈 Coding Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abdulmoiz781&bg_color=0d1117&color=0ea5e9&line=0ea5e9&point=ffffff&area=true&area_color=0ea5e9&hide_border=true&radius=6" width="100%"/>
+| 🌊 [**UrbanFloodBench**](https://github.com/Abdull-Moizz/UrbanFloodBench) | Spatio-temporal graph neural network that predicts urban flood water levels across 1D drainage and 2D surface nodes | `PyTorch` `GNN` `Jupyter` |
+| 📄 [**pdf-rag**](https://github.com/Abdull-Moizz/pdf-rag) | Q&A over PDFs with retrieval-augmented generation, hybrid retrieval and a Streamlit UI | `Python` `RAG` `Streamlit` `Claude API` |
+| 🧮 [**CalcMaster**](https://github.com/Abdull-Moizz/CalcMaster) | Desktop scientific calculator with offline graph plotting, differentiation, equation solving and unit conversion | `C#` `.NET` |
+| 🧠 [**Mental-Health-And-Technology-Usage**](https://github.com/Abdull-Moizz/Mental-Health-And-Tehnology-Usage) | ML model that predicts mental health status from lifestyle and environmental factors | `Python` `scikit-learn` |
+| 🎓 [**SmartAcademicPortal**](https://github.com/Abdull-Moizz/SmartAcademicPortal) | Academic management portal | `JavaScript` |
+| 📅 [**Event-Management-System**](https://github.com/Abdull-Moizz/Event-Management-System) | Event planning and management system | `JavaScript` |
+| 🎮 [**Mini_Games**](https://github.com/Abdull-Moizz/Mini_Games) | Classic mini-games written in several languages, including Assembly | `Assembly` `C++` |
 
 ---
 
@@ -105,7 +115,7 @@
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abdulmoiz781)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abdull-Moizz)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@gmail.com)
 
@@ -117,8 +127,8 @@
 
 <!-- SNAKE (needs .github/workflows/snake.yml to run once) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abdulmoiz781/Abdulmoiz781/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="snake animation" src="https://raw.githubusercontent.com/Abdulmoiz781/Abdulmoiz781/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abdull-Moizz/Abdull-Moizz/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="snake animation" src="https://raw.githubusercontent.com/Abdull-Moizz/Abdull-Moizz/output/github-contribution-grid-snake.svg" />
 </picture>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:0ea5e9,100:0d1117&animation=fadeIn" width="100%"/>
