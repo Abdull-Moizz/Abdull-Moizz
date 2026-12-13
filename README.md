@@ -5,9 +5,9 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0EA5E9&center=true&vCenter=true&width=800&lines=Gold+Medalist;Data+Scientist+%7C+Full+Stack+Developer+%7C+AI%2FML+Engineer" alt="Typing SVG" /></a>
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/abdul-moiz-333027374/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" /></a>
 <a href="https://github.com/Abdull-Moizz"><img src="https://img.shields.io/badge/GitHub-0d1117?style=flat&logo=github&logoColor=white" /></a>
-<a href="mailto:YOUR-EMAIL@gmail.com"><img src="https://img.shields.io/badge/Email-0EA5E9?style=flat&logo=gmail&logoColor=white" /></a>
+<a href="mailto:am297624@gmail.com"><img src="https://img.shields.io/badge/Email-0EA5E9?style=flat&logo=gmail&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=Abdull-Moizz&label=Profile%20Views&color=0ea5e9&style=flat" />
 
 </div>
@@ -125,7 +125,7 @@
 | 🚗 **Lane Change Detection System** | Computer vision system that detects road lanes and lane changes from driving video | `Python` `OpenCV` `Computer Vision` |
 | 📄 [**pdf-rag**](https://github.com/Abdull-Moizz/pdf-rag) | Q&A over PDFs with retrieval-augmented generation, hybrid retrieval and a Streamlit UI | `Python` `RAG` `Streamlit` `Claude API` |
 | 🧮 [**CalcMaster**](https://github.com/Abdull-Moizz/CalcMaster) | Desktop scientific calculator with offline graph plotting, differentiation, equation solving and unit conversion | `C#` `.NET` |
-| 🧠 [**Mental-Health-And-Technology-Usage**](https://github.com/Abdull-Moizz/Mental-Health-And-Tehnology-Usage) | ML model that predicts mental health status from lifestyle and environmental factors | `Python` `scikit-learn` |
+| 🧠 [**Mental-Health-And-Technology-Usage**](https://github.com/Abdull-Moizz/Mental-Health-And-Technology-Usage) | ML model that predicts mental health status from lifestyle and environmental factors | `Python` `scikit-learn` |
 | 🎓 [**SmartAcademicPortal**](https://github.com/Abdull-Moizz/SmartAcademicPortal) | Academic management portal | `JavaScript` |
 | 📅 [**Event-Management-System**](https://github.com/Abdull-Moizz/Event-Management-System) | Event planning and management system | `JavaScript` |
 | 🎮 [**Mini_Games**](https://github.com/Abdull-Moizz/Mini_Games) | Classic mini-games written in several languages, including Assembly | `Assembly` `C++` |
@@ -137,8 +137,8 @@
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abdull-Moizz)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR-EMAIL@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdul-moiz-333027374/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:am297624@gmail.com)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=0EA5E9&center=true&vCenter=true&width=600&lines=Data+is+the+new+oil+%E2%80%94+models+are+the+refinery." />
 
