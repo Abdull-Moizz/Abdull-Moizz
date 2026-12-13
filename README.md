@@ -126,7 +126,7 @@
 | 🎮 [**Last Stand**](https://github.com/Abdull-Moizz/Last-Stand-SFML) | 2D wave-survival shooter: fight off demons with sprite animation, directional shooting, enemy AI and collision detection | `C++` `SFML` |
 | 🧠 [**Mental-Health-And-Technology-Usage**](https://github.com/Abdull-Moizz/Mental-Health-And-Technology-Usage) | ML model that predicts mental health status from lifestyle and environmental factors | `Python` `scikit-learn` |
 | 🎓 [**SmartAcademicPortal**](https://github.com/Abdull-Moizz/SmartAcademicPortal) | Academic management portal | `JavaScript` |
-| 📅 [**Event-Management-System**](https://github.com/Abdull-Moizz/Event-Management-System) | Event planning and management system | `JavaScript` |
+| 📅 [**Event-Management-System**](https://github.com/Abdull-Moizz/Event-Management-System) | React app to discover live events from the Ticketmaster API, search by city or category, and register for events | `React` `Redux` `JavaScript` |
 | 🎮 [**Mini_Games**](https://github.com/Abdull-Moizz/Mini_Games) | Snake in 16-bit x86 Assembly (runs in DOSBox) and a console Minesweeper in C++ with three difficulty levels | `Assembly` `C++` |
 
 ---
