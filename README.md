@@ -122,9 +122,10 @@
 |---|---|---|
 | 🌊 [**UrbanFloodBench**](https://github.com/Abdull-Moizz/UrbanFloodBench) | Spatio-temporal graph neural network that predicts urban flood water levels across 1D drainage and 2D surface nodes | `PyTorch` `GNN` `Jupyter` |
 | 💻 [**CodeCollab**](https://github.com/sdnr1418/CodeCollab) <br><sub>👥 Team Project</sub> | Real-time collaborative code editor where teams share rooms, edit code together live, chat and run code in the browser | `MongoDB` `Express` `React` `Node.js` `Socket.IO` `Yjs` `Monaco Editor` `Redux Toolkit` `Tailwind CSS` `Judge0` `JWT` `PWA` |
-| 🚗 **Lane Change Detection System** | Computer vision system that detects road lanes and lane changes from driving video | `Python` `OpenCV` `Computer Vision` |
-| 📄 [**pdf-rag**](https://github.com/Abdull-Moizz/pdf-rag) | Q&A over PDFs with retrieval-augmented generation, hybrid retrieval and a Streamlit UI | `Python` `RAG` `Streamlit` `Claude API` |
+| 🚗 [**Lane Change Detection System**](https://github.com/Abdull-Moizz/Lane-Change-Detection) | Computer vision system that detects road lanes and lane changes from driving video | `Python` `OpenCV` `Computer Vision` |
+| 📄 [**pdf-rag**](https://github.com/Abdull-Moizz/pdf-rag) | Q&A over PDFs with retrieval-augmented generation, hybrid retrieval and a Streamlit UI | `Python` `RAG` `Streamlit` `FAISS` `Groq` |
 | 🧮 [**CalcMaster**](https://github.com/Abdull-Moizz/CalcMaster) | Desktop scientific calculator with offline graph plotting, differentiation, equation solving and unit conversion | `C#` `.NET` |
+| 🎮 [**Last Stand**](https://github.com/Abdull-Moizz/Last-Stand-SFML) | 2D wave-survival shooter: fight off demons with sprite animation, directional shooting, enemy AI and collision detection | `C++` `SFML` |
 | 🧠 [**Mental-Health-And-Technology-Usage**](https://github.com/Abdull-Moizz/Mental-Health-And-Technology-Usage) | ML model that predicts mental health status from lifestyle and environmental factors | `Python` `scikit-learn` |
 | 🎓 [**SmartAcademicPortal**](https://github.com/Abdull-Moizz/SmartAcademicPortal) | Academic management portal | `JavaScript` |
 | 📅 [**Event-Management-System**](https://github.com/Abdull-Moizz/Event-Management-System) | Event planning and management system | `JavaScript` |
